@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="en" data-type="software" data-site-kind="gaming">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Studio 2⁷ — Independent Browser &amp; 3D Game Studio</title>
+  <meta name="description" content="Studio 2⁷ (pow7studio) builds focused 3D browser games. Play Space Odyssey free in your browser across 34 handcrafted tiny planets.">
+  <meta name="theme-color" content="#171717">
+  <meta name="page-type" content="software">
+  <meta name="site-kind" content="gaming">
+  <link rel="canonical" href="https://pow7.studio/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://pow7.studio/">
+  <meta property="og:title" content="Studio 2⁷ — Independent Browser &amp; 3D Game Studio">
+  <meta property="og:description" content="Play Space Odyssey free in your browser: mine fuel, build a rocket, and explore 34 handcrafted 3D tiny planets.">
+  <meta property="og:image" content="https://pow7.studio/assets/og-image.jpg">
+  <meta property="og:image:alt" content="Space Odyssey key art showing an astronaut, rocket launchpad, Moon, and Mars">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="assets/icon.svg">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="Studio two to the seventh power — Home">
+        <img src="assets/logo-dark.svg" alt="Studio 2⁷" width="112" height="44">
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="#space-odyssey">Space Odyssey</a>
+        <a href="#gallery">Gameplay</a>
+        <a href="#studio">About</a>
+        <a href="#contact">Press &amp; Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-primary" href="https://pow7studio.itch.io/space-odyssey" target="_blank" rel="noopener noreferrer">Play Space Odyssey</a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Toggle navigation menu">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <div class="wrap mobile-menu-inner">
+        <a href="#space-odyssey">Space Odyssey</a>
+        <a href="#gallery">Gameplay</a>
+        <a href="#studio">About</a>
+        <a href="#contact">Press &amp; Contact</a>
+        <a class="btn btn-primary btn-full" href="https://pow7studio.itch.io/space-odyssey" target="_blank" rel="noopener noreferrer">Play Space Odyssey</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Screen 1: Hero -->
+    <section class="section section-ink hero" id="top" data-enter>
+      <canvas class="starfield" id="starfield" aria-hidden="true"></canvas>
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Studio 2⁷ · pow7studio</p>
+          <h1>Small worlds.<br>Built to play in your browser.</h1>
+          <p class="lead">
+            Our debut release, <strong>Space Odyssey</strong>, packs 34 handcrafted 3D tiny planets,
+            rocket crafting, and orbital flight into one instant-play browser game.
+          </p>
+          <div class="cta-row">
+            <a class="btn btn-primary btn-lg" href="https://pow7studio.itch.io/space-odyssey" target="_blank" rel="noopener noreferrer">Play Space Odyssey</a>
+            <a class="btn btn-ghost btn-lg" href="https://pow7studio.itch.io/" target="_blank" rel="noopener noreferrer">Follow on itch.io</a>
+          </div>
+
+          <dl class="hero-facts" aria-label="Studio highlights">
+            <div>
+              <dt>Handcrafted worlds</dt>
+              <dd>34</dd>
+            </div>
+            <div>
+              <dt>Install size</dt>
+              <dd>0 MB</dd>
+            </div>
+            <div>
+              <dt>Two to the seventh</dt>
+              <dd>128</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-media">
+          <a class="media-frame hero-art-link" href="https://pow7studio.itch.io/space-odyssey" target="_blank" rel="noopener noreferrer" aria-label="Launch Space Odyssey on itch.io">
+            <img src="assets/hero.webp" alt="Space Odyssey key art showing an astronaut, rocket launchpad, Moon, and Mars" width="1344" height="756" fetchpriority="high">
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Screen 2: Flagship Release -->
+    <section class="section section-paper" id="space-odyssey">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow eyebrow-ink">Flagship Release</p>
+            <h2>Space Odyssey</h2>
+          </div>
+          <p class="section-intro">
+            Harvest ice for fuel, assemble a rocket on your homeworld, and chart a course across
+            34 spherical planets—from the Moon and Mars to uncharted outer worlds.
+          </p>
+        </div>
+
+        <div class="mission-grid">
+          <div class="mission-steps" role="tablist" aria-label="Gameplay phases">
+            <button class="mission-step is-active" type="button" role="tab" aria-selected="true" data-shot="assets/shot-harvest.webp" data-alt="Astronaut mining blue ice crystals on a low-poly green planet">
+              <span class="step-num">01</span>
+              <span class="step-body">
+                <strong>Mine your own fuel</strong>
+                <span>Salvage parts and harvest surface ice to power your launchpad.</span>
+              </span>
+            </button>
+
+            <button class="mission-step" type="button" role="tab" aria-selected="false" data-shot="assets/shot-build.webp" data-alt="Astronaut assembling a rocket launchpad next to solar panels and a fox companion">
+              <span class="step-num">02</span>
+              <span class="step-body">
+                <strong>Build your first rocket</strong>
+                <span>Craft structures, solar arrays, and launch stages right on the surface.</span>
+              </span>
+            </button>
+
+            <button class="mission-step" type="button" role="tab" aria-selected="false" data-shot="assets/shot-rocket.webp" data-alt="Rocket lifting off from a cratered moon toward nearby asteroids">
+              <span class="step-num">03</span>
+              <span class="step-body">
+                <strong>Pilot into orbit</strong>
+                <span>Blast off from Earth to the Moon, Mars, and beyond with real gravity arcs.</span>
+              </span>
+            </button>
+
+            <button class="mission-step" type="button" role="tab" aria-selected="false" data-shot="assets/shot-worlds.webp" data-alt="Astronaut exploring a purple alien world with glowing crystal formations">
+              <span class="step-num">04</span>
+              <span class="step-body">
+                <strong>Explore 34 tiny planets</strong>
+                <span>Each sphere has its own biome, resources, and orbital route to master.</span>
+              </span>
+            </button>
+          </div>
+
+          <div class="mission-stage">
+            <div class="media-frame stage-frame">
+              <img id="mission-preview" src="assets/shot-harvest.webp" alt="Astronaut mining blue ice crystals on a low-poly green planet" width="1280" height="799">
+            </div>
+          </div>
+        </div>
+
+        <dl class="spec-strip">
+          <div>
+            <dt>Playable On</dt>
+            <dd>Desktop &amp; Mobile WebGL Browser</dd>
+          </div>
+          <div>
+            <dt>Languages</dt>
+            <dd>English &amp; Traditional Chinese (繁體中文)</dd>
+          </div>
+          <div>
+            <dt>Availability</dt>
+            <dd>Full 34-Planet Edition live on itch.io</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- Screen 3: Gameplay Gallery -->
+    <section class="section section-ink" id="gallery">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">In-Game Captures</p>
+            <h2>Inside the game</h2>
+          </div>
+          <a class="btn btn-primary" href="https://pow7studio.itch.io/space-odyssey" target="_blank" rel="noopener noreferrer">Play in Browser</a>
+        </div>
+
+        <div class="gallery-grid">
+          <button class="gallery-tile" type="button" data-lightbox="assets/shot-harvest.webp" data-alt="Space Odyssey gameplay: mining ice for fuel on Earth">
+            <img src="assets/shot-harvest.webp" alt="Space Odyssey gameplay: mining ice for fuel on Earth" width="1280" height="799" loading="lazy">
+          </button>
+          <button class="gallery-tile" type="button" data-lightbox="assets/shot-build.webp" data-alt="Space Odyssey gameplay: crafting parts and building a rocket">
+            <img src="assets/shot-build.webp" alt="Space Odyssey gameplay: crafting parts and building a rocket" width="1280" height="799" loading="lazy">
+          </button>
+          <button class="gallery-tile" type="button" data-lightbox="assets/shot-rocket.webp" data-alt="Space Odyssey gameplay: piloting a rocket from the Moon">
+            <img src="assets/shot-rocket.webp" alt="Space Odyssey gameplay: piloting a rocket from the Moon" width="1280" height="801" loading="lazy">
+          </button>
+          <button class="gallery-tile" type="button" data-lightbox="assets/shot-worlds.webp" data-alt="Space Odyssey gameplay: discovering outer crystal worlds">
+            <img src="assets/shot-worlds.webp" alt="Space Odyssey gameplay: discovering outer crystal worlds" width="1280" height="799" loading="lazy">
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Screen 4: Studio Story & Pipeline -->
+    <section class="section section-paper" id="studio">
+      <div class="wrap studio-grid">
+        <div class="studio-story">
+          <p class="eyebrow eyebrow-ink">The Studio</p>
+          <h2>Why Studio 2⁷</h2>
+          <p class="story-lead">
+            Two to the seventh power is <strong>128</strong>—a nod to the 128-byte and 128-kilobyte
+            eras when tight technical limits forced sharper, more memorable game design.
+          </p>
+          <p class="story-copy">
+            Studio 2⁷ builds compact, tactile 3D games that boot straight in a browser tab with no
+            launcher, no account wall, and no filler. Every pixel and mechanic earns its weight.
+          </p>
+          <div class="brand-proof">
+            <img src="assets/logo-light.svg" alt="Studio 2⁷ official mark" width="144" height="56">
+          </div>
+        </div>
+
+        <div class="pipeline">
+          <h3>Studio pipeline</h3>
+          <ol class="pipeline-list">
+            <li>
+              <span class="status-pill status-live">Live Now</span>
+              <h4>Space Odyssey · 34-Planet Edition</h4>
+              <p>Playable in desktop and mobile browsers on itch.io, with ongoing onboarding and performance updates.</p>
+            </li>
+            <li>
+              <span class="status-pill">In Preparation</span>
+              <h4>Supporter Pack &amp; Web Portal Releases</h4>
+              <p>Original Voyage soundtrack, printable planet field guide, and dedicated web-portal editions.</p>
+            </li>
+            <li>
+              <span class="status-pill">Next</span>
+              <h4>Project 02</h4>
+              <p>Early prototyping begins following Space Odyssey’s full portal rollout.</p>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- Screen 5: Press, Support & Footer -->
+    <section class="section section-ink section-close" id="contact">
+      <div class="wrap">
+        <div class="close-head">
+          <p class="eyebrow">Play · Support · Publishing</p>
+          <h2>Launch Space Odyssey or reach the studio.</h2>
+        </div>
+
+        <div class="contact-grid">
+          <a class="contact-card contact-card-accent" href="https://pow7studio.itch.io/space-odyssey" target="_blank" rel="noopener noreferrer">
+            <span class="card-kicker">Players &amp; Supporters</span>
+            <h3>Play &amp; support on itch.io</h3>
+            <p>Jump straight into the browser build, leave a rating, add Space Odyssey to a collection, or tip Studio 2⁷.</p>
+            <span class="card-action">Open pow7studio.itch.io →</span>
+          </a>
+
+          <div class="contact-card">
+            <span class="card-kicker">Press, Web Portals &amp; Creators</span>
+            <h3>hello@pow7.studio</h3>
+            <p>Reach out for web portal licensing, creator coverage, press assets, or player feedback.</p>
+            <div class="card-buttons">
+              <a class="btn btn-primary" href="mailto:hello@pow7.studio">Email Studio 2⁷</a>
+              <button class="btn btn-ghost" type="button" id="copy-email" data-email="hello@pow7.studio">Copy Address</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
+        <img src="assets/logo-dark.svg" alt="Studio 2⁷" width="96" height="38">
+        <p>© 2026 Studio 2⁷ (pow7studio). Independent games built for the web.</p>
+      </div>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="https://pow7studio.itch.io/space-odyssey" target="_blank" rel="noopener noreferrer">Space Odyssey</a>
+        <a href="https://pow7studio.itch.io/" target="_blank" rel="noopener noreferrer">itch.io Profile</a>
+        <a href="mailto:hello@pow7.studio">hello@pow7.studio</a>
+      </nav>
+    </div>
+  </footer>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Gameplay screenshot preview">
+    <button class="lightbox-close" type="button" aria-label="Close preview">×</button>
+    <img id="lightbox-img" src="" alt="">
+  </dialog>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
