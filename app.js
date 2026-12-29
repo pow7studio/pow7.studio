@@ -18,6 +18,30 @@
     });
   }
 
+  // Hero gameplay preview video toggle (respects reduced motion)
+  const heroVideo = document.getElementById('hero-video');
+  const videoToggle = document.getElementById('toggle-video');
+  if (heroVideo && videoToggle) {
+    const syncToggle = () => {
+      const paused = heroVideo.paused;
+      videoToggle.textContent = paused ? 'Play preview' : 'Pause preview';
+      videoToggle.setAttribute('aria-pressed', String(paused));
+    };
+    if (prefersReducedMotion) {
+      heroVideo.pause();
+      syncToggle();
+    }
+    heroVideo.addEventListener('play', syncToggle);
+    heroVideo.addEventListener('pause', syncToggle);
+    videoToggle.addEventListener('click', () => {
+      if (heroVideo.paused) {
+        heroVideo.play().catch(() => {});
+      } else {
+        heroVideo.pause();
+      }
+    });
+  }
+
   // Interactive Space Odyssey mission loop selector
   const stepButtons = document.querySelectorAll('.mission-step');
   const previewImg = document.getElementById('mission-preview');
