@@ -1,18 +1,23 @@
 <!doctype html>
-<html lang="en" data-type="software" data-site-kind="gaming">
+<html lang="en" data-type="software" data-site-kind="gaming" data-page="home">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Studio 2⁷ — Independent Browser &amp; 3D Game Studio</title>
+  <title>Studio 2⁷ — Independent Browser & 3D Game Studio</title>
   <meta name="description" content="Studio 2⁷ (pow7studio) builds focused 3D browser games. Play the Space Odyssey Chapter 1 browser demo free, or unlock all 34 worlds at 50% OFF (£2.99) in the Winter Sale.">
   <meta name="theme-color" content="#171717">
   <meta name="page-type" content="software">
   <meta name="site-kind" content="gaming">
   <link rel="canonical" href="https://pow7.studio/">
+  <link rel="alternate" hreflang="en" href="https://pow7.studio/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://pow7.studio/zh-hant/">
+  <link rel="alternate" hreflang="ja" href="https://pow7.studio/ja/">
+  <link rel="alternate" hreflang="x-default" href="https://pow7.studio/">
   <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_GB">
   <meta property="og:url" content="https://pow7.studio/">
-  <meta property="og:title" content="Studio 2⁷ — Space Odyssey Free Browser Demo &amp; 50% OFF Winter Sale">
-  <meta property="og:description" content="Play Space Odyssey Chapter 1 free in your browser: mine fuel, launch a rocket, and land on the Moon &amp; Mars. Unlock all 34 worlds for £2.99 (50% OFF).">
+  <meta property="og:title" content="Studio 2⁷ — Space Odyssey Free Browser Demo & 50% OFF Winter Sale">
+  <meta property="og:description" content="Play Space Odyssey Chapter 1 free in your browser: mine fuel, launch a rocket, and land on the Moon & Mars. Unlock all 34 worlds for £2.99 (50% OFF).">
   <meta property="og:image" content="https://pow7.studio/assets/og-image.jpg">
   <meta property="og:image:alt" content="Space Odyssey key art showing an astronaut, rocket launchpad, Moon, and Mars">
   <meta name="twitter:card" content="summary_large_image">
@@ -21,15 +26,15 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to main content</a>
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to main content</a>
 
   <div class="sale-bar" role="region" aria-label="Winter Sale announcement">
     <div class="wrap sale-bar-inner">
       <p class="sale-bar-text">
-        <span class="sale-tag">Winter Sale · 50% OFF</span>
-        Full 34-World Edition <strong>£2.99</strong> <span class="sale-reg">£5.99</span> · Play Chapter 1 Demo free in your browser
+        <span class="sale-tag" data-i18n="saleTag">Winter Sale · 50% OFF</span>
+        <span data-i18n-html="saleText">Full 34-World Edition <strong>£2.99</strong> <span class="sale-reg">£5.99</span> · Play Chapter 1 Demo free in your browser</span>
       </p>
-      <a class="sale-bar-link" href="https://pow7studio.itch.io/space-odyssey" target="_blank" rel="noopener noreferrer">Play &amp; Claim 50% OFF →</a>
+      <a class="sale-bar-link" href="https://pow7studio.itch.io/space-odyssey" target="_blank" rel="noopener noreferrer" data-i18n="saleLink">Play & Claim 50% OFF →</a>
     </div>
   </div>
 
@@ -40,16 +45,21 @@
       </a>
 
       <nav class="site-nav" id="site-nav" aria-label="Primary">
-        <a href="#space-odyssey">Space Odyssey</a>
-        <a href="#editions">Editions</a>
-        <a href="#gallery">Gameplay</a>
-        <a href="#studio">About</a>
-        <a href="press/">Press Kit</a>
-        <a href="#contact">Contact</a>
+        <a href="#space-odyssey" data-i18n="navGame">Space Odyssey</a>
+        <a href="#editions" data-i18n="navEditions">Editions</a>
+        <a href="#gallery" data-i18n="navGallery">Gameplay</a>
+        <a href="#studio" data-i18n="navAbout">About</a>
+        <a href="press/" data-keep-lang data-base-href="press/" data-i18n="navPress">Press Kit</a>
+        <a href="#contact" data-i18n="navContact">Contact</a>
       </nav>
 
       <div class="header-actions">
-        <a class="btn btn-primary" href="https://pow7studio.itch.io/space-odyssey" target="_blank" rel="noopener noreferrer">Play Free Demo</a>
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+  <a class="lang-btn is-active" href="./?lang=en" data-set-lang="en" aria-current="true">EN</a>
+  <a class="lang-btn" href="zh-hant/" data-set-lang="zh-Hant" aria-current="false">繁中</a>
+  <a class="lang-btn" href="ja/" data-set-lang="ja" aria-current="false">日本語</a>
+</div>
+        <a class="btn btn-primary" href="https://pow7studio.itch.io/space-odyssey" target="_blank" rel="noopener noreferrer" data-i18n="navPlayDemo">Play Free Demo</a>
         <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Toggle navigation menu">
           <span></span>
           <span></span>
@@ -59,13 +69,18 @@
 
     <div class="mobile-menu" id="mobile-menu" hidden>
       <div class="wrap mobile-menu-inner">
-        <a href="#space-odyssey">Space Odyssey</a>
-        <a href="#editions">Editions</a>
-        <a href="#gallery">Gameplay</a>
-        <a href="#studio">About</a>
-        <a href="press/">Press Kit</a>
-        <a href="#contact">Contact</a>
-        <a class="btn btn-primary btn-full" href="https://pow7studio.itch.io/space-odyssey" target="_blank" rel="noopener noreferrer">Play Free Demo · 50% OFF Full</a>
+        <a href="#space-odyssey" data-i18n="navGame">Space Odyssey</a>
+        <a href="#editions" data-i18n="navEditions">Editions</a>
+        <a href="#gallery" data-i18n="navGallery">Gameplay</a>
+        <a href="#studio" data-i18n="navAbout">About</a>
+        <a href="press/" data-keep-lang data-base-href="press/" data-i18n="navPress">Press Kit</a>
+        <a href="#contact" data-i18n="navContact">Contact</a>
+        <div class="lang-switch mobile-lang-switch" role="group" aria-label="Language switcher">
+  <a class="lang-btn is-active" href="./?lang=en" data-set-lang="en" aria-current="true">EN</a>
+  <a class="lang-btn" href="zh-hant/" data-set-lang="zh-Hant" aria-current="false">繁中</a>
+  <a class="lang-btn" href="ja/" data-set-lang="ja" aria-current="false">日本語</a>
+</div>
+        <a class="btn btn-primary btn-full" href="https://pow7studio.itch.io/space-odyssey" target="_blank" rel="noopener noreferrer" data-i18n="mobilePlayDemo">Play Free Demo · 50% OFF Full</a>
       </div>
     </div>
   </header>
@@ -76,29 +91,25 @@
       <canvas class="starfield" id="starfield" aria-hidden="true"></canvas>
       <div class="wrap hero-grid">
         <div class="hero-copy">
-          <p class="eyebrow">Studio 2⁷ · pow7studio · Winter Sale 50% OFF</p>
-          <h1>Small worlds.<br>Built to play in your browser.</h1>
-          <p class="lead">
-            Try our debut 3D browser adventure, <strong>Space Odyssey</strong>, free right now in Chapter 1
-            (Earth → Moon → Mars) with zero install, or unlock all <strong>34 handcrafted planets</strong> for
-            <strong>£2.99</strong> during our Winter Sale.
-          </p>
+          <p class="eyebrow" data-i18n="heroEyebrow">Studio 2⁷ · pow7studio · Winter Sale 50% OFF</p>
+          <h1 data-i18n-html="heroTitle">Small worlds.<br>Built to play in your browser.</h1>
+          <p class="lead" data-i18n-html="heroLead">Try our debut 3D browser adventure, <strong>Space Odyssey</strong>, free right now in Chapter 1 (Earth → Moon → Mars) with zero install, or unlock all <strong>34 handcrafted planets</strong> for <strong>£2.99</strong> during our Winter Sale.</p>
           <div class="cta-row">
-            <a class="btn btn-primary btn-lg" href="https://pow7studio.itch.io/space-odyssey" target="_blank" rel="noopener noreferrer">Play Free Chapter 1 Demo</a>
-            <a class="btn btn-ghost btn-lg" href="https://pow7studio.itch.io/space-odyssey" target="_blank" rel="noopener noreferrer">Unlock 34 Worlds · £2.99</a>
+            <a class="btn btn-primary btn-lg" href="https://pow7studio.itch.io/space-odyssey" target="_blank" rel="noopener noreferrer" data-i18n="heroCtaPrimary">Play Free Chapter 1 Demo</a>
+            <a class="btn btn-ghost btn-lg" href="https://pow7studio.itch.io/space-odyssey" target="_blank" rel="noopener noreferrer" data-i18n="heroCtaSecondary">Unlock 34 Worlds · £2.99</a>
           </div>
 
           <dl class="hero-facts" aria-label="Studio highlights">
             <div>
-              <dt>Handcrafted worlds</dt>
+              <dt data-i18n="factWorldsLabel">Handcrafted worlds</dt>
               <dd>34</dd>
             </div>
             <div>
-              <dt>Winter Sale (50% OFF)</dt>
+              <dt data-i18n="factSaleLabel">Winter Sale (50% OFF)</dt>
               <dd>£2.99 <span class="fact-strike">£5.99</span></dd>
             </div>
             <div>
-              <dt>Languages</dt>
+              <dt data-i18n="factLangsLabel">Languages</dt>
               <dd>6</dd>
             </div>
           </dl>
@@ -114,8 +125,8 @@
             </a>
           </div>
           <div class="video-caption-bar">
-            <span class="video-caption-text">Live 3D WebGL gameplay · Earth → Liftoff → Mars → Spire</span>
-            <button class="video-toggle" type="button" id="toggle-video" aria-pressed="false">Pause preview</button>
+            <span class="video-caption-text" data-i18n="videoCaption">Live 3D WebGL gameplay · Earth → Liftoff → Mars → Spire</span>
+            <button class="video-toggle" type="button" id="toggle-video" aria-pressed="false" data-i18n="videoPause">Pause preview</button>
           </div>
         </div>
       </div>
@@ -126,13 +137,10 @@
       <div class="wrap">
         <div class="section-head">
           <div>
-            <p class="eyebrow eyebrow-ink">Flagship Release</p>
+            <p class="eyebrow eyebrow-ink" data-i18n="flagshipEyebrow">Flagship Release</p>
             <h2>Space Odyssey</h2>
           </div>
-          <p class="section-intro">
-            Harvest ice for fuel, assemble a rocket on your homeworld, and chart a course across
-            34 spherical planets—from the Moon and Mars to uncharted outer worlds.
-          </p>
+          <p class="section-intro" data-i18n="flagshipIntro">Harvest ice for fuel, assemble a rocket on your homeworld, and chart a course across 34 spherical planets, from the Moon and Mars to uncharted outer worlds.</p>
         </div>
 
         <div class="mission-grid">
@@ -140,32 +148,32 @@
             <button class="mission-step is-active" type="button" role="tab" aria-selected="true" data-shot="assets/shot-harvest.webp" data-alt="Astronaut mining blue ice crystals on a low-poly green planet">
               <span class="step-num">01</span>
               <span class="step-body">
-                <strong>Mine your own fuel</strong>
-                <span>Salvage parts and harvest surface ice to power your launchpad.</span>
+                <strong data-i18n="step1Title">Mine your own fuel</strong>
+                <span data-i18n="step1Desc">Salvage parts and harvest surface ice to power your launchpad.</span>
               </span>
             </button>
 
             <button class="mission-step" type="button" role="tab" aria-selected="false" data-shot="assets/shot-build.webp" data-alt="Astronaut assembling a rocket launchpad next to solar panels and a fox companion">
               <span class="step-num">02</span>
               <span class="step-body">
-                <strong>Build your first rocket</strong>
-                <span>Craft structures, solar arrays, and launch stages right on the surface.</span>
+                <strong data-i18n="step2Title">Build your first rocket</strong>
+                <span data-i18n="step2Desc">Craft structures, solar arrays, and launch stages right on the surface.</span>
               </span>
             </button>
 
             <button class="mission-step" type="button" role="tab" aria-selected="false" data-shot="assets/shot-rocket.webp" data-alt="Rocket lifting off from a cratered moon toward nearby asteroids">
               <span class="step-num">03</span>
               <span class="step-body">
-                <strong>Pilot into orbit</strong>
-                <span>Blast off from Earth to the Moon, Mars, and beyond with real gravity arcs.</span>
+                <strong data-i18n="step3Title">Pilot into orbit</strong>
+                <span data-i18n="step3Desc">Blast off from Earth to the Moon, Mars, and beyond with real gravity arcs.</span>
               </span>
             </button>
 
             <button class="mission-step" type="button" role="tab" aria-selected="false" data-shot="assets/shot-worlds.webp" data-alt="Astronaut exploring a purple alien world with glowing crystal formations">
               <span class="step-num">04</span>
               <span class="step-body">
-                <strong>Explore 34 tiny planets</strong>
-                <span>Each sphere has its own biome, resources, and orbital route to master.</span>
+                <strong data-i18n="step4Title">Explore 34 tiny planets</strong>
+                <span data-i18n="step4Desc">Each sphere has its own biome, resources, and orbital route to master.</span>
               </span>
             </button>
           </div>
@@ -179,69 +187,69 @@
 
         <dl class="spec-strip">
           <div>
-            <dt>Playable On</dt>
-            <dd>Desktop &amp; Mobile WebGL Browser</dd>
+            <dt data-i18n="specPlatformLabel">Playable On</dt>
+            <dd data-i18n="specPlatformVal">Desktop & Mobile WebGL Browser</dd>
           </div>
           <div>
-            <dt>Languages (6)</dt>
-            <dd>EN · 繁體中文 · 日本語 · 한국어 · FR · ES</dd>
+            <dt data-i18n="specLangLabel">Languages (6)</dt>
+            <dd data-i18n="specLangVal">EN · 繁體中文 · 日本語 · 한국어 · FR · ES</dd>
           </div>
           <div>
-            <dt>Progress Transfer</dt>
-            <dd>1-Click Demo → Full Edition Save Export</dd>
+            <dt data-i18n="specSaveLabel">Progress Transfer</dt>
+            <dd data-i18n="specSaveVal">1-Click Demo → Full Edition Save Export</dd>
           </div>
         </dl>
 
         <div class="editions-block" id="editions">
           <div class="editions-head">
             <div>
-              <p class="eyebrow eyebrow-ink">Winter Sale · 50% OFF</p>
-              <h3>Choose your mission</h3>
+              <p class="eyebrow eyebrow-ink" data-i18n="editionsEyebrow">Winter Sale · 50% OFF</p>
+              <h3 data-i18n="editionsTitle">Choose your mission</h3>
             </div>
-            <p class="editions-note">Start free in your browser and carry your save straight into the Full Edition.</p>
+            <p class="editions-note" data-i18n="editionsNote">Start free in your browser and carry your save straight into the Full Edition.</p>
           </div>
 
           <div class="editions-grid">
             <article class="edition-card">
               <div class="edition-top">
-                <span class="status-pill">Instant Browser Play</span>
-                <h4>Chapter 1 Demo</h4>
-                <p class="edition-price"><strong>Free</strong> <span>£0 · 0 MB install</span></p>
+                <span class="status-pill" data-i18n="ed1Pill">Instant Browser Play</span>
+                <h4 data-i18n="ed1Title">Chapter 1 Demo</h4>
+                <p class="edition-price" data-i18n-html="ed1Price"><strong>Free</strong> <span>£0 · 0 MB install</span></p>
               </div>
               <ul class="edition-list">
-                <li>Play Earth → Moon → Mars in browser</li>
-                <li>Desktop &amp; touch controls in 6 languages</li>
-                <li>1-click Save Export into Full Edition</li>
+                <li data-i18n="ed1Li1">Play Earth → Moon → Mars in browser</li>
+                <li data-i18n="ed1Li2">Desktop & touch controls in 6 languages</li>
+                <li data-i18n="ed1Li3">1-click Save Export into Full Edition</li>
               </ul>
-              <a class="btn btn-ink btn-full" href="https://pow7studio.itch.io/space-odyssey" target="_blank" rel="noopener noreferrer">Play Free Demo</a>
+              <a class="btn btn-ink btn-full" href="https://pow7studio.itch.io/space-odyssey" target="_blank" rel="noopener noreferrer" data-i18n="ed1Cta">Play Free Demo</a>
             </article>
 
             <article class="edition-card edition-card-featured">
               <div class="edition-top">
-                <span class="status-pill status-live">Winter Sale · 50% OFF</span>
-                <h4>Full 34-World Edition</h4>
+                <span class="status-pill status-live" data-i18n="ed2Pill">Winter Sale · 50% OFF</span>
+                <h4 data-i18n="ed2Title">Full 34-World Edition</h4>
                 <p class="edition-price"><strong>£2.99</strong> <span class="price-strike">£5.99</span></p>
               </div>
               <ul class="edition-list">
-                <li>All 34 handcrafted planets &amp; full ending</li>
-                <li>50 resources, 32 recipes &amp; upgrades</li>
-                <li>Offline HTML5 build + Demo save import</li>
+                <li data-i18n="ed2Li1">All 34 handcrafted planets & full ending</li>
+                <li data-i18n="ed2Li2">50 resources, 32 recipes & upgrades</li>
+                <li data-i18n="ed2Li3">Offline HTML5 build + Demo save import</li>
               </ul>
-              <a class="btn btn-primary btn-full" href="https://pow7studio.itch.io/space-odyssey" target="_blank" rel="noopener noreferrer">Unlock Full Edition — £2.99</a>
+              <a class="btn btn-primary btn-full" href="https://pow7studio.itch.io/space-odyssey" target="_blank" rel="noopener noreferrer" data-i18n="ed2Cta">Unlock Full Edition · £2.99</a>
             </article>
 
             <article class="edition-card">
               <div class="edition-top">
-                <span class="status-pill status-live">Bonus Bundle · 50% OFF</span>
-                <h4>Supporter Pack</h4>
+                <span class="status-pill status-live" data-i18n="ed3Pill">Bonus Bundle · 50% OFF</span>
+                <h4 data-i18n="ed3Title">Supporter Pack</h4>
                 <p class="edition-price"><strong>£3.99</strong> <span class="price-strike">£7.99</span></p>
               </div>
               <ul class="edition-list">
-                <li>Original <em>Voyage</em> OST (MP3 + cue map)</li>
-                <li>Printable 34-World Planet Field Guide</li>
-                <li>Studio 2⁷ behind-the-scenes Dev Notes</li>
+                <li data-i18n-html="ed3Li1">Original <em>Voyage</em> OST (MP3 + cue map)</li>
+                <li data-i18n="ed3Li2">Printable 34-World Planet Field Guide</li>
+                <li data-i18n="ed3Li3">Studio 2⁷ behind-the-scenes Dev Notes</li>
               </ul>
-              <a class="btn btn-ink btn-full" href="https://pow7studio.itch.io/space-odyssey" target="_blank" rel="noopener noreferrer">Get Supporter Pack — £3.99</a>
+              <a class="btn btn-ink btn-full" href="https://pow7studio.itch.io/space-odyssey" target="_blank" rel="noopener noreferrer" data-i18n="ed3Cta">Get Supporter Pack · £3.99</a>
             </article>
           </div>
         </div>
@@ -253,10 +261,10 @@
       <div class="wrap">
         <div class="section-head">
           <div>
-            <p class="eyebrow">In-Game Captures</p>
-            <h2>Inside the game</h2>
+            <p class="eyebrow" data-i18n="galleryEyebrow">In-Game Captures</p>
+            <h2 data-i18n="galleryTitle">Inside the game</h2>
           </div>
-          <a class="btn btn-primary" href="https://pow7studio.itch.io/space-odyssey" target="_blank" rel="noopener noreferrer">Play Free Demo</a>
+          <a class="btn btn-primary" href="https://pow7studio.itch.io/space-odyssey" target="_blank" rel="noopener noreferrer" data-i18n="navPlayDemo">Play Free Demo</a>
         </div>
 
         <div class="gallery-grid">
@@ -280,38 +288,32 @@
     <section class="section section-paper" id="studio">
       <div class="wrap studio-grid">
         <div class="studio-story">
-          <p class="eyebrow eyebrow-ink">The Studio</p>
-          <h2>Why Studio 2⁷</h2>
-          <p class="story-lead">
-            Two to the seventh power is <strong>128</strong>—a nod to the 128-byte and 128-kilobyte
-            eras when tight technical limits forced sharper, more memorable game design.
-          </p>
-          <p class="story-copy">
-            Studio 2⁷ builds compact, tactile 3D games that boot straight in a browser tab with no
-            launcher, no account wall, and no filler. Every pixel and mechanic earns its weight.
-          </p>
+          <p class="eyebrow eyebrow-ink" data-i18n="studioEyebrow">The Studio</p>
+          <h2 data-i18n="studioTitle">Why Studio 2⁷</h2>
+          <p class="story-lead" data-i18n-html="storyLead">Two to the seventh power is <strong>128</strong>: a nod to the 128-byte and 128-kilobyte eras when tight technical limits forced sharper, more memorable game design.</p>
+          <p class="story-copy" data-i18n="storyCopy">Studio 2⁷ builds compact, tactile 3D games that boot straight in a browser tab with no launcher, no account wall, and no filler. Every pixel and mechanic earns its weight.</p>
           <div class="brand-proof">
             <img src="assets/logo-light.svg" alt="Studio 2⁷ official mark" width="144" height="56">
           </div>
         </div>
 
         <div class="pipeline">
-          <h3>Studio pipeline</h3>
+          <h3 data-i18n="pipelineTitle">Studio pipeline</h3>
           <ol class="pipeline-list">
             <li>
-              <span class="status-pill status-live">Live Now · 50% OFF</span>
-              <h4>Space Odyssey · Demo, Full Edition &amp; Supporter Pack</h4>
-              <p>Free Chapter 1 browser demo live on itch.io, with Full 34-World Edition (£2.99) and Supporter Pack (£3.99) in our Winter Sale.</p>
+              <span class="status-pill status-live" data-i18n="pipe1Pill">Live Now · 50% OFF</span>
+              <h4 data-i18n="pipe1Title">Space Odyssey · Demo, Full Edition & Supporter Pack</h4>
+              <p data-i18n="pipe1Desc">Free Chapter 1 browser demo live on itch.io, with Full 34-World Edition (£2.99) and Supporter Pack (£3.99) in our Winter Sale.</p>
             </li>
             <li>
-              <span class="status-pill">Queued · 10 Jan</span>
-              <h4>CrazyGames Web Portal Edition</h4>
-              <p>Cloud-save HTML5 portal edition built and QA-verified; launching on CrazyGames when submissions reopen on 10 Jan 2027.</p>
+              <span class="status-pill" data-i18n="pipe2Pill">Queued · 10 Jan</span>
+              <h4 data-i18n="pipe2Title">CrazyGames Web Portal Edition</h4>
+              <p data-i18n="pipe2Desc">Cloud-save HTML5 portal edition built and QA-verified; launching on CrazyGames when submissions reopen on 10 Jan 2027.</p>
             </li>
             <li>
-              <span class="status-pill">Next</span>
-              <h4>Project 02</h4>
-              <p>Early prototyping begins following Space Odyssey’s full web-portal rollout.</p>
+              <span class="status-pill" data-i18n="pipe3Pill">Next</span>
+              <h4 data-i18n="pipe3Title">Project 02</h4>
+              <p data-i18n="pipe3Desc">Early prototyping begins following Space Odyssey’s full web-portal rollout.</p>
             </li>
           </ol>
         </div>
@@ -322,26 +324,26 @@
     <section class="section section-ink section-close" id="contact">
       <div class="wrap">
         <div class="close-head">
-          <p class="eyebrow">Play · Support · Publishing</p>
-          <h2>Launch Space Odyssey or reach the studio.</h2>
+          <p class="eyebrow" data-i18n="closeEyebrow">Play · Support · Publishing</p>
+          <h2 data-i18n="closeTitle">Launch Space Odyssey or reach the studio.</h2>
         </div>
 
         <div class="contact-grid">
           <a class="contact-card contact-card-accent" href="https://pow7studio.itch.io/space-odyssey" target="_blank" rel="noopener noreferrer">
-            <span class="card-kicker">Players &amp; Supporters</span>
-            <h3>Play free demo &amp; claim 50% OFF</h3>
-            <p>Jump straight into the Chapter 1 browser demo on itch.io, unlock all 34 worlds for £2.99, or back Studio 2⁷ with the Supporter Pack.</p>
-            <span class="card-action">Open pow7studio.itch.io →</span>
+            <span class="card-kicker" data-i18n="card1Kicker">Players & Supporters</span>
+            <h3 data-i18n="card1Title">Play free demo & claim 50% OFF</h3>
+            <p data-i18n="card1Desc">Jump straight into the Chapter 1 browser demo on itch.io, unlock all 34 worlds for £2.99, or back Studio 2⁷ with the Supporter Pack.</p>
+            <span class="card-action" data-i18n="card1Action">Open pow7studio.itch.io →</span>
           </a>
 
           <div class="contact-card">
-            <span class="card-kicker">Press, Web Portals &amp; Creators</span>
+            <span class="card-kicker" data-i18n="card2Kicker">Press, Web Portals & Creators</span>
             <h3>hello@pow7.studio</h3>
-            <p>Reach out for web portal licensing, creator coverage, press assets, or player feedback.</p>
+            <p data-i18n="card2Desc">Reach out for web portal licensing, creator coverage, press assets, or player feedback.</p>
             <div class="card-buttons">
-              <a class="btn btn-primary" href="mailto:hello@pow7.studio">Email Studio 2⁷</a>
-              <a class="btn btn-ghost" href="press/">Press Kit</a>
-              <button class="btn btn-ghost" type="button" id="copy-email" data-email="hello@pow7.studio">Copy Address</button>
+              <a class="btn btn-primary" href="mailto:hello@pow7.studio" data-i18n="btnEmail">Email Studio 2⁷</a>
+              <a class="btn btn-ghost" href="press/" data-keep-lang data-base-href="press/" data-i18n="navPress">Press Kit</a>
+              <button class="btn btn-ghost" type="button" id="copy-email" data-email="hello@pow7.studio" data-i18n="btnCopy">Copy Address</button>
             </div>
           </div>
         </div>
@@ -353,12 +355,12 @@
     <div class="wrap footer-inner">
       <div class="footer-brand">
         <img src="assets/logo-dark.svg" alt="Studio 2⁷" width="96" height="38">
-        <p>© 2026 Studio 2⁷ (pow7studio). Independent games built for the web.</p>
+        <p data-i18n="footerCopy">© 2026 Studio 2⁷ (pow7studio). Independent games built for the web.</p>
       </div>
       <nav class="footer-links" aria-label="Footer">
         <a href="https://pow7studio.itch.io/space-odyssey" target="_blank" rel="noopener noreferrer">Space Odyssey</a>
-        <a href="press/">Press Kit</a>
-        <a href="https://pow7studio.itch.io/" target="_blank" rel="noopener noreferrer">itch.io Profile</a>
+        <a href="press/" data-keep-lang data-base-href="press/" data-i18n="navPress">Press Kit</a>
+        <a href="https://pow7studio.itch.io/" target="_blank" rel="noopener noreferrer" data-i18n="footerProfile">itch.io Profile</a>
         <a href="mailto:hello@pow7.studio">hello@pow7.studio</a>
       </nav>
     </div>
@@ -369,6 +371,7 @@
     <img id="lightbox-img" src="" alt="">
   </dialog>
 
+  <script src="i18n.js" defer></script>
   <script src="app.js" defer></script>
 </body>
 </html>

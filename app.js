@@ -1,5 +1,6 @@
 (() => {
   const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const t = (key, fallback) => (window.POW7_I18N ? window.POW7_I18N.t(key) || fallback : fallback);
 
   // Mobile navigation toggle
   const menuToggle = document.querySelector('.menu-toggle');
@@ -24,7 +25,7 @@
   if (heroVideo && videoToggle) {
     const syncToggle = () => {
       const paused = heroVideo.paused;
-      videoToggle.textContent = paused ? 'Play preview' : 'Pause preview';
+      videoToggle.textContent = paused ? t('videoPlay', 'Play preview') : t('videoPause', 'Pause preview');
       videoToggle.setAttribute('aria-pressed', String(paused));
     };
     if (prefersReducedMotion) {
@@ -33,12 +34,30 @@
     }
     heroVideo.addEventListener('play', syncToggle);
     heroVideo.addEventListener('pause', syncToggle);
+    window.addEventListener('pow7:langchange', syncToggle);
     videoToggle.addEventListener('click', () => {
       if (heroVideo.paused) {
         heroVideo.play().catch(() => {});
       } else {
         heroVideo.pause();
       }
+    });
+  }
+
+  // Animated WebP preview toggle (OpenBot Sites variant)
+  const heroAnim = document.getElementById('hero-anim');
+  if (heroAnim && videoToggle) {
+    let paused = prefersReducedMotion;
+    const syncAnim = () => {
+      heroAnim.src = paused ? (heroAnim.dataset.static || 'assets/hero.webp') : (heroAnim.dataset.animated || 'assets/gameplay-preview.webp');
+      videoToggle.textContent = paused ? t('videoPlay', 'Play preview') : t('videoPause', 'Pause preview');
+      videoToggle.setAttribute('aria-pressed', String(paused));
+    };
+    syncAnim();
+    window.addEventListener('pow7:langchange', syncAnim);
+    videoToggle.addEventListener('click', () => {
+      paused = !paused;
+      syncAnim();
     });
   }
 
@@ -86,10 +105,9 @@
       const email = copyBtn.dataset.email || 'hello@pow7.studio';
       try {
         await navigator.clipboard.writeText(email);
-        const original = copyBtn.textContent;
-        copyBtn.textContent = 'Copied';
+        copyBtn.textContent = t('btnCopied', 'Copied');
         window.setTimeout(() => {
-          copyBtn.textContent = original;
+          copyBtn.textContent = t('btnCopy', 'Copy Address');
         }, 1800);
       } catch {
         window.location.href = `mailto:${email}`;
